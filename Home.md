@@ -1,9 +1,8 @@
 This project is not a renderer, but a helper library to make writing of graphics app easier. I think of it as a workshop full of tools.
 It is a thin abstraction over OpenGL.
+
 My goal is to have a handy workshop using which I can implement computer graphics techniques.
-An application can be written by just using the OpenGL abstractions, and using  
-Or it can be written using full feature set, such as lighting system, asset manager, Editor etc.
-This way it is up to the author to choose 
+An application can be written by just using the OpenGL abstractions, or it can be written using the full-feature set, such as lighting system, asset manager, Editor etc. This way it is up to the author to choose how simple/complex, compact/explicit etc the app will be.
 
 # Current features
 It has RAII abstractions over following OpenGL objects/resources:
