@@ -33,6 +33,7 @@ It has RAII abstractions over following OpenGL objects/resources:
 * Can handle compute shader, vertex+fragment shaders, or vertex+geometry+fragment shaders
 * Has a reload method, which only replaces existing program if new shader code compiles and links successfully, that enables hot reloading without reloading the app and without breaking the app by submitting a broken shader.
 * Has a library of shader snippets which can be included in shaders using `GL_ARB_shading_language_include`. Any file added to the shader library under assets/shaders/lib becomes a "named string" that can be included in app shaders.
+* Has a common/utility library functions stored in name strings to be used in other shaders (without a fear of including same file more than once)
 * Has methods for uploading uniforms such as setInteger, setVector3, setMatrix4
 * Also has helper utilities to reflect on uniforms (their name, type, location) and uniform blocks (uniform names and offsets) in the shader (especially used by the Material system)
 
